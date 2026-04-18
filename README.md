@@ -68,7 +68,7 @@ Features include:
 
 ## Exploratory Data Analysis (EDA)
 
-### ✔ Data Quality Checks
+###  Data Quality Checks
 
 - Checked missing values  
 - Identified duplicate records  
